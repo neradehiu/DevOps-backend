@@ -20,7 +20,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 @CrossOrigin(origins = {
         "http://10.0.2.2:8000",
         "http://127.0.0.1:8000",
-        "http://159.65.0.228:8080"
+        "http://165.22.55.126:8080"
 }, allowCredentials = "true")
 @RequiredArgsConstructor
 public class WorkPostedController {

@@ -62,8 +62,8 @@ public class SecurityConfig {
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(List.of(
-                "http://159.65.0.228",
-                "http://159.65.0.228:80",
+                "http://165.22.55.126",
+                "http://165.22.55.126:80",
                 "http://localhost",
                 "http://localhost:3000",
                 "http://localhost:5000"
