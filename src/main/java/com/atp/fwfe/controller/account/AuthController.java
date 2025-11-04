@@ -43,5 +43,9 @@ public class AuthController {
     public ResponseEntity<String> validateToken(@RequestHeader("Authorization") String token) {
         return accService.validateToken(token);
     }
+    @GetMapping("/test")
+    public ResponseEntity<String> test() {
+        return ResponseEntity.ok("✅ AuthController hoạt động bình thường!");
+    }
 
 }
